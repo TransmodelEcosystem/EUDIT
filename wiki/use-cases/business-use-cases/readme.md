@@ -80,7 +80,7 @@ I. **Post-trip** *(+ end of payment (CHARGING MOMENT))*
 - pay your trips
 - receive the final price
 - automatic purchase (renew your contract)
-
+- Post-payment models, such as usage-based charging, account-based travel, EMV/check-in check-out or Fairtiq-like flows, require a different process because the travel right, usage events, charging and final amount may be confirmed after travel or after validation events
 **After 'the Forge', this is re-scoped to:**
 * payment is the responsibility of the Retailer, use this BUC to check if the Retailer has all information required
 * look also to BUC-D.
